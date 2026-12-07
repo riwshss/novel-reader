@@ -7,6 +7,14 @@
       "iterations": 20000,
       "chunkCount": 70,
       "builtAt": 1792394027240
+    },
+    {
+      "id": "longzu5",
+      "title": "龙族Ⅴ：悼亡者的归来",
+      "salt": "fdf28107c64d7ee72cae18786b393c46",
+      "iterations": 20000,
+      "chunkCount": 4,
+      "builtAt": 1796655147691
     }
   ]
 }
